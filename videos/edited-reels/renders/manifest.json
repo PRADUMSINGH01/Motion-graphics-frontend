@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "batchPath": "E:\\reel-editor\\videos\\edited-reels\\rows.json",
+  "manifestPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\manifest.json",
+  "total": 6,
+  "completed": 6,
+  "failed": 0,
+  "skipped": 0,
+  "rows": [
+    {
+      "index": 0,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\night-street.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 60836,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:47:39.983Z",
+      "completedAt": "2026-12-23T20:48:44.145Z",
+      "variables": {
+        "name": "night-street",
+        "footage": "assets/night-street.mp4",
+        "kicker": "NIGHT STREET",
+        "hook": "WET NIGHT",
+        "line1": "KEEP WALKING",
+        "line2": "NEON ON THE ROAD",
+        "line3": "ONE MINUTE CUT",
+        "accent": "#d4ff3a"
+      }
+    },
+    {
+      "index": 1,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\phone-skate.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 49600,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:48:44.147Z",
+      "completedAt": "2026-12-23T20:49:37.734Z",
+      "variables": {
+        "name": "phone-skate",
+        "footage": "assets/phone-skate.mp4",
+        "kicker": "PHONE CAPTURE",
+        "hook": "LAND IT",
+        "line1": "HOLD THE PHONE",
+        "line2": "CATCH THE TRICK",
+        "line3": "VERTICAL FRAME",
+        "accent": "#ff3d8a"
+      }
+    },
+    {
+      "index": 2,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\laptop-desk.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 47060,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:49:37.736Z",
+      "completedAt": "2026-12-23T20:50:26.609Z",
+      "variables": {
+        "name": "laptop-desk",
+        "footage": "assets/laptop-desk.mp4",
+        "kicker": "LAPTOP CUT",
+        "hook": "ON THE DESK",
+        "line1": "OPEN THE CUT",
+        "line2": "MOVE THE PLAYHEAD",
+        "line3": "PREVIEW THE FRAME",
+        "accent": "#ffb020"
+      }
+    },
+    {
+      "index": 3,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\stage-lights.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 53095,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:50:26.612Z",
+      "completedAt": "2026-12-23T20:51:22.543Z",
+      "variables": {
+        "name": "stage-lights",
+        "footage": "assets/stage-lights.mp4",
+        "kicker": "STAGE LIGHTS",
+        "hook": "LIGHTS UP",
+        "line1": "CROWD IN FRONT",
+        "line2": "BEAMS CROSS",
+        "line3": "HOLD THE SHOT",
+        "accent": "#d4ff3a"
+      }
+    },
+    {
+      "index": 4,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\night-market.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 41978,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:51:22.545Z",
+      "completedAt": "2026-12-23T20:52:06.270Z",
+      "variables": {
+        "name": "night-market",
+        "footage": "assets/night-market.mp4",
+        "kicker": "NIGHT MARKET",
+        "hook": "STEAM UP",
+        "line1": "HOT OFF THE TRAY",
+        "line2": "SAUCE AND LIME",
+        "line3": "OVERHEAD SHOT",
+        "accent": "#ff3d8a"
+      }
+    },
+    {
+      "index": 5,
+      "outputPath": "E:\\reel-editor\\videos\\edited-reels\\renders\\room-projector.mp4",
+      "status": "completed",
+      "durationMs": 8400,
+      "renderTimeMs": 39372,
+      "reference_background": {
+        "kind": "solid",
+        "rgb": [
+          16,
+          20,
+          12
+        ]
+      },
+      "error": null,
+      "startedAt": "2026-12-23T20:52:06.273Z",
+      "completedAt": "2026-12-23T20:52:47.410Z",
+      "variables": {
+        "name": "room-projector",
+        "footage": "assets/room-projector.mp4",
+        "kicker": "ROOM PLAYBACK",
+        "hook": "PLAY IT BACK",
+        "line1": "WALL BECOMES SCREEN",
+        "line2": "PALMS IN THE DARK",
+        "line3": "WATCH THE CUT",
+        "accent": "#ffb020"
+      }
+    }
+  ]
+}

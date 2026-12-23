@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.cache/
+.pnpm-store/
+.vite/
+coverage/
+*.tsbuildinfo
+artifacts/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+videos/**/.hyperframes/
+videos/**/.transcode-cache/
+videos/**/.thumbnails/

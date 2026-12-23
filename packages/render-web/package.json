@@ -1,0 +1,16 @@
+{
+  "name": "@reel/render-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./worker": "./src/preview.worker.ts",
+    "./export-worker": "./src/export.worker.ts"
+  },
+  "dependencies": {
+    "@reel/engine": "workspace:*",
+    "@reel/protocol": "workspace:*",
+    "mp4-muxer": "^5.1.5"
+  }
+}
