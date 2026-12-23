@@ -1,0 +1,8 @@
+{
+  "assertions": [
+    { "kind": "appearsBy", "selector": "#hook", "bySec": 0.2 },
+    { "kind": "appearsBy", "selector": "#cap1", "bySec": 0.5 },
+    { "kind": "appearsBy", "selector": "#end-card", "bySec": 6.25 },
+    { "kind": "before", "a": "#hook", "b": "#end-card" }
+  ]
+}

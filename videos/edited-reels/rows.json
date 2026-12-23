@@ -1,0 +1,62 @@
+[
+  {
+    "name": "night-street",
+    "footage": "assets/night-street.mp4",
+    "kicker": "NIGHT STREET",
+    "hook": "WET NIGHT",
+    "line1": "KEEP WALKING",
+    "line2": "NEON ON THE ROAD",
+    "line3": "ONE MINUTE CUT",
+    "accent": "#d4ff3a"
+  },
+  {
+    "name": "phone-skate",
+    "footage": "assets/phone-skate.mp4",
+    "kicker": "PHONE CAPTURE",
+    "hook": "LAND IT",
+    "line1": "HOLD THE PHONE",
+    "line2": "CATCH THE TRICK",
+    "line3": "VERTICAL FRAME",
+    "accent": "#ff3d8a"
+  },
+  {
+    "name": "laptop-desk",
+    "footage": "assets/laptop-desk.mp4",
+    "kicker": "LAPTOP CUT",
+    "hook": "ON THE DESK",
+    "line1": "OPEN THE CUT",
+    "line2": "MOVE THE PLAYHEAD",
+    "line3": "PREVIEW THE FRAME",
+    "accent": "#ffb020"
+  },
+  {
+    "name": "stage-lights",
+    "footage": "assets/stage-lights.mp4",
+    "kicker": "STAGE LIGHTS",
+    "hook": "LIGHTS UP",
+    "line1": "CROWD IN FRONT",
+    "line2": "BEAMS CROSS",
+    "line3": "HOLD THE SHOT",
+    "accent": "#d4ff3a"
+  },
+  {
+    "name": "night-market",
+    "footage": "assets/night-market.mp4",
+    "kicker": "NIGHT MARKET",
+    "hook": "STEAM UP",
+    "line1": "HOT OFF THE TRAY",
+    "line2": "SAUCE AND LIME",
+    "line3": "OVERHEAD SHOT",
+    "accent": "#ff3d8a"
+  },
+  {
+    "name": "room-projector",
+    "footage": "assets/room-projector.mp4",
+    "kicker": "ROOM PLAYBACK",
+    "hook": "PLAY IT BACK",
+    "line1": "WALL BECOMES SCREEN",
+    "line2": "PALMS IN THE DARK",
+    "line3": "WATCH THE CUT",
+    "accent": "#ffb020"
+  }
+]

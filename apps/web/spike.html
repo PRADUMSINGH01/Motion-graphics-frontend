@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reel Engine Spike</title>
+    <style>
+      html, body { margin: 0; background: #111318; color: #e8eaf0; font: 14px/1.45 system-ui, sans-serif; }
+      main { display: grid; grid-template-columns: auto 1fr; gap: 24px; padding: 24px; }
+      canvas { width: 360px; height: 640px; border-radius: 18px; background: #000; box-shadow: 0 20px 60px #0009; }
+      pre { white-space: pre-wrap; word-break: break-word; background: #1b1e26; padding: 16px; border-radius: 12px; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <canvas id="preview" width="540" height="960"></canvas>
+      <div><h1>Reel engine spike</h1><p id="status">Booting…</p><pre id="output"></pre></div>
+    </main>
+    <script type="module" src="/src/spike.ts"></script>
+  </body>
+</html>

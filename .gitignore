@@ -1,54 +1,16 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
-/node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
-.DS_Store
-*.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
-.env*
-!.env.example
-
-# vercel
-.vercel
-
-# typescript
+node_modules/
+dist/
+.cache/
+.pnpm-store/
+.vite/
+coverage/
 *.tsbuildinfo
-next-env.d.ts
-
-# reports & benchmarks
-*.report.html
-
-# scratch & tool files
-.claude/
-scratch_*.ps1
-
-# HyperFrames CLI local state and in-progress render folders
-.hyperframes/
-.*.hf-transaction-*/
-work-*-*/
+artifacts/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+videos/**/.hyperframes/
+videos/**/.transcode-cache/
+videos/**/.thumbnails/

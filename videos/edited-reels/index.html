@@ -1,0 +1,267 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"footage","type":"string","label":"Footage","default":"assets/night-street.mp4"},
+    {"id":"kicker","type":"string","label":"Kicker","default":"NIGHT STREET"},
+    {"id":"hook","type":"string","label":"Hook","default":"WET NIGHT"},
+    {"id":"line1","type":"string","label":"Caption 1","default":"KEEP WALKING"},
+    {"id":"line2","type":"string","label":"Caption 2","default":"NEON ON THE ROAD"},
+    {"id":"line3","type":"string","label":"Caption 3","default":"ONE MINUTE CUT"},
+    {"id":"accent","type":"color","label":"Accent","default":"#d4ff3a"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>Edited sample reel</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      :root {
+        --night: #10140c;
+        --ink: #f3f6ea;
+        --lime: #d4ff3a;
+        --magenta: #ff3d8a;
+        --amber: #ffb020;
+        --muted: #b8c2a6;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px;
+        height: 1920px;
+        overflow: hidden;
+        background: var(--night);
+        color: var(--ink);
+        font-family: Outfit, sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        background: var(--night);
+      }
+      .clip { position: absolute; inset: 0; }
+      #shot {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+      }
+      #footage {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      #chrome {
+        position: absolute;
+        inset: 0;
+        z-index: 3;
+      }
+      #topbar {
+        position: absolute;
+        top: 300px;
+        left: 120px;
+        width: 768px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-family: "Space Mono", monospace;
+        font-size: 28px;
+        letter-spacing: 0.08em;
+      }
+      #sample {
+        background: var(--lime);
+        color: var(--night);
+        padding: 8px 14px;
+        font-weight: 700;
+      }
+      #kicker {
+        color: var(--ink);
+        background: #10140cd9;
+        padding: 6px 10px;
+      }
+      #hook-wrap {
+        position: absolute;
+        top: 368px;
+        left: 120px;
+        width: 768px;
+      }
+      #hook {
+        display: inline-block;
+        font-size: 84px;
+        font-weight: 800;
+        line-height: 0.92;
+        letter-spacing: -0.05em;
+        color: var(--ink);
+        background: #10140cd9;
+        padding: 8px 12px 12px;
+      }
+      #hook-rule {
+        display: block;
+        width: 220px;
+        height: 10px;
+        margin-top: 18px;
+        background: var(--accent, var(--lime));
+        transform-origin: left center;
+      }
+      #captions {
+        position: absolute;
+        left: 120px;
+        width: 660px;
+        top: 1088px;
+        height: 160px;
+        z-index: 4;
+      }
+      .cap {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        font-size: 52px;
+        font-weight: 800;
+        line-height: 1.05;
+        letter-spacing: -0.04em;
+        color: var(--ink);
+      }
+      .cap span {
+        display: inline-block;
+        background: #10140cd9;
+        color: var(--ink);
+        padding: 10px 16px;
+        box-shadow: inset 8px 0 0 var(--magenta);
+      }
+      #progress {
+        position: absolute;
+        left: 120px;
+        width: 660px;
+        top: 1224px;
+        height: 10px;
+        background: #f3f6ea33;
+      }
+      #progress-fill {
+        display: block;
+        width: 100%;
+        height: 100%;
+        background: var(--magenta);
+        transform-origin: left center;
+      }
+      #crop span {
+        position: absolute;
+        width: 42px;
+        height: 42px;
+        border: 4px solid var(--lime);
+      }
+      #crop .tl { top: 268px; left: 96px; border-right: 0; border-bottom: 0; }
+      #crop .tr { top: 268px; right: 168px; border-left: 0; border-bottom: 0; }
+      #crop .bl { top: 1188px; left: 96px; border-right: 0; border-top: 0; }
+      #crop .br { top: 1188px; right: 276px; border-left: 0; border-top: 0; }
+      #end {
+        position: absolute;
+        inset: 0;
+        z-index: 5;
+        display: grid;
+        place-items: center;
+        background: #10140c;
+      }
+      #end-card {
+        width: 640px;
+        padding: 48px 40px;
+        background: var(--lime);
+        color: var(--night);
+      }
+      #end-card p {
+        font-family: "Space Mono", monospace;
+        font-size: 28px;
+        letter-spacing: 0.08em;
+      }
+      #end-card h2 {
+        margin-top: 12px;
+        font-size: 72px;
+        line-height: 0.92;
+        letter-spacing: -0.05em;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="8.4"
+      data-width="1080"
+      data-height="1920"
+      data-fps="30"
+    >
+      <div id="shot">
+        <video
+          id="footage"
+          src="assets/night-street.mp4"
+          data-var-src="footage"
+          muted
+          playsinline
+          data-start="0"
+          data-duration="5.96"
+          data-track-index="0"
+        ></video>
+      </div>
+
+      <div id="chrome" class="clip" data-start="0" data-duration="5.96" data-track-index="1" data-track-kind="graphics">
+        <div id="topbar">
+          <span id="sample">SAMPLE REEL</span>
+          <span id="kicker" data-var-text="kicker">NIGHT STREET</span>
+        </div>
+        <div id="hook-wrap">
+          <div id="hook" data-var-text="hook">WET NIGHT</div>
+          <i id="hook-rule"></i>
+        </div>
+        <div id="crop" aria-hidden="true" data-layout-ignore>
+          <span class="tl"></span>
+          <span class="tr"></span>
+          <span class="bl"></span>
+          <span class="br"></span>
+        </div>
+        <div id="progress" data-layout-ignore><i id="progress-fill"></i></div>
+      </div>
+
+      <div id="captions" class="clip" data-start="0" data-duration="5.96" data-track-index="2" data-track-kind="captions">
+        <div id="cap1" class="cap"><span data-var-text="line1">KEEP WALKING</span></div>
+        <div id="cap2" class="cap"><span data-var-text="line2">NEON ON THE ROAD</span></div>
+        <div id="cap3" class="cap"><span data-var-text="line3">ONE MINUTE CUT</span></div>
+      </div>
+
+      <div id="end" class="clip" data-start="5.96" data-duration="2.44" data-track-index="3" data-track-kind="graphics" data-layout-allow-occlusion>
+        <div id="end-card">
+          <p>REEL · 1080 × 1920</p>
+          <h2>CUT ON THE LAPTOP</h2>
+        </div>
+      </div>
+    </div>
+    <script>
+      const vars = window.__hyperframes.getVariables();
+      document.documentElement.style.setProperty("--accent", vars.accent || "#d4ff3a");
+
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#shot", { scale: 1 }, { scale: 1.08, duration: 5.96, ease: "none" }, 0);
+      tl.fromTo("#hook-rule", { scaleX: 0 }, { scaleX: 1, duration: 0.42, ease: "expo.out" }, 0.12);
+      tl.fromTo("#crop span", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.28, stagger: 0.06, ease: "power3.out" }, 0.18);
+      tl.fromTo("#progress-fill", { scaleX: 0 }, { scaleX: 1, duration: 5.96, ease: "none" }, 0);
+
+      const caps = [
+        { id: "#cap1", start: 0.22, end: 1.95 },
+        { id: "#cap2", start: 2.08, end: 3.9 },
+        { id: "#cap3", start: 4.04, end: 5.85 },
+      ];
+      caps.forEach((cap) => {
+        tl.set(cap.id, { autoAlpha: 0 }, 0);
+        tl.fromTo(cap.id, { autoAlpha: 0, y: 28 }, { autoAlpha: 1, y: 0, duration: 0.22, ease: "power3.out" }, cap.start);
+        tl.to(cap.id, { autoAlpha: 0, duration: 0.12, ease: "power2.in" }, cap.end - 0.12);
+        tl.set(cap.id, { autoAlpha: 0 }, cap.end);
+      });
+
+      tl.fromTo("#end-card", { opacity: 0, y: 28 }, { opacity: 1, y: 0, duration: 0.22, ease: "expo.out" }, 5.96);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -1,34 +1,23 @@
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
-    "allowJs": true,
-    "skipLibCheck": true,
-    "strict": true,
     "noEmit": true,
-    "esModuleInterop": true,
-    "module": "esnext",
-    "moduleResolution": "bundler",
-    "resolveJsonModule": true,
-    "isolatedModules": true,
-    "jsx": "react-jsx",
-    "incremental": true,
-    "plugins": [
-      {
-        "name": "next"
-      }
-    ],
+    "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"]
+      "@reel/protocol": ["packages/protocol/src/index.ts"],
+      "@reel/engine": ["packages/engine/src/index.ts"],
+      "@reel/ingest": ["packages/ingest/src/index.ts"],
+      "@reel/render-web": ["packages/render-web/src/index.ts"]
     }
   },
   "include": [
-    "next-env.d.ts",
-    "**/*.ts",
-    "**/*.tsx",
-    ".next/types/**/*.ts",
-    ".next/dev/types/**/*.ts",
-    "**/*.mts"
+    "packages/*/src/**/*.ts",
+    "apps/*/src/**/*.ts",
+    "apps/web/src/**/*.tsx",
+    "apps/web/src/**/*.ts",
+    "tests/**/*.ts",
+    "tools/**/*.ts",
+    "vitest.config.ts"
   ],
-  "exclude": ["node_modules", "frontend"]
+  "exclude": ["node_modules", "dist", "artifacts"]
 }
